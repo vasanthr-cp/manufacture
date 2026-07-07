@@ -1,4 +1,4 @@
-from odoo import Command, _, api, models
+from odoo import Command, api, models
 from odoo.exceptions import UserError
 
 
@@ -20,7 +20,7 @@ class ProductTemplate(models.Model):
                     diff = rec.env["product.attribute"].browse(diff_ids)
                     if diff:
                         raise UserError(
-                            _(
+                            rec.env._(
                                 "The attributes you're trying to remove are used in "
                                 "the BoM as a match with Component (Product Template). "
                                 "To remove these attributes, first remove the BOM line "
@@ -47,7 +47,7 @@ class ProductTemplate(models.Model):
                 if len(diff) > 0:
                     attr_recs = self.env["product.attribute"].browse(diff)
                     raise UserError(
-                        _(
+                        self.env._(
                             "This product template is used as a component in the "
                             "BOMs for %(bom)s and attribute(s) %(attributes)s is "
                             "not present in all such product(s), and this would "

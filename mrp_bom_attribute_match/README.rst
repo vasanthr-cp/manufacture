@@ -24,7 +24,7 @@ BOM Attribute Match
     :target: https://github.com/OCA/manufacture/tree/19.0/mrp_bom_attribute_match
     :alt: OCA/manufacture
 .. |badge4| image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :target: https://translation.odoo-community.org/projects/manufacture-18-0/manufacture-18-0-mrp_bom_attribute_match
+    :target: https://translation.odoo-community.org/projects/manufacture-19-0/manufacture-19-0-mrp_bom_attribute_match
     :alt: Translate me on Weblate
 .. |badge5| image:: https://img.shields.io/badge/runboat-Try%20me-875A7B.png
     :target: https://runboat.odoo-community.org/builds?repo=OCA/manufacture&target_branch=19.0
